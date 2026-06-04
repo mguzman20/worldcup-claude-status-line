@@ -10,6 +10,16 @@ Shows the 2026 FIFA World Cup live in your Claude Code terminal status bar: acti
 
 ## Install
 
+### Option A — Plugin marketplace (recommended)
+
+```
+/plugin marketplace add mguzman20/worldcup-claude-status-line
+/plugin install worldcup-2026-statusline@worldcup-2026
+/worldcup-2026-statusline:setup
+```
+
+### Option B — Clone manually
+
 **1. Clone the repo into your Claude skills directory:**
 
 ```bash
@@ -22,7 +32,7 @@ git clone https://github.com/mguzman20/worldcup-claude-status-line.git ~/.claude
 /worldcup-2026-statusline:setup
 ```
 
-That's it. The skill detects your Python interpreter and script path automatically, writes the `statusLine` config to `~/.claude/settings.json`, and shows you a preview. Restart Claude Code and the status bar appears.
+Either way, the setup skill detects your Python interpreter and script path automatically, writes the `statusLine` config to `~/.claude/settings.json`, and shows you a preview. Restart Claude Code and the status bar appears.
 
 ---
 

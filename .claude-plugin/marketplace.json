@@ -1,0 +1,27 @@
+{
+  "name": "worldcup-2026",
+  "description": "Live FIFA World Cup 2026 scores and schedule in your Claude Code status bar",
+  "owner": {
+    "name": "mguzman",
+    "email": "m.gguzman@uc.cl"
+  },
+  "plugins": [
+    {
+      "name": "worldcup-2026-statusline",
+      "displayName": "World Cup 2026 Status Line",
+      "source": {
+        "source": "github",
+        "repo": "mguzman20/worldcup-claude-status-line"
+      },
+      "description": "Shows live FIFA World Cup 2026 scores, last result, and next match in your Claude Code status bar. No API key required.",
+      "author": {
+        "name": "mguzman"
+      },
+      "homepage": "https://github.com/mguzman20/worldcup-claude-status-line",
+      "repository": "https://github.com/mguzman20/worldcup-claude-status-line",
+      "license": "MIT",
+      "keywords": ["worldcup", "football", "soccer", "fifa", "statusline", "sports"],
+      "category": "productivity"
+    }
+  ]
+}
