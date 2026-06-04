@@ -13,7 +13,7 @@ Shows the 2026 FIFA World Cup live in your Claude Code terminal status bar: acti
 **1. Clone the repo into your Claude skills directory:**
 
 ```bash
-git clone https://github.com/<you>/worldcup-claude-status-line.git ~/.claude/skills/worldcup-2026-statusline
+git clone https://github.com/mguzman20/worldcup-claude-status-line.git ~/.claude/skills/worldcup-2026-statusline
 ```
 
 **2. Run the setup skill inside Claude Code:**
