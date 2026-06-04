@@ -124,11 +124,11 @@ class TestRenderLive(unittest.TestCase):
 class TestRenderUpcoming(unittest.TestCase):
     def test_next_match_shown(self):
         ko = NOW + timedelta(hours=3)
-        events = [make_event("Spain", "Italy", ko)]
+        events = [make_event("Spain", "Morocco", ko)]
         out = render_at(events)
         self.assertIn("⏭ NEXT", out)
         self.assertIn("🇪🇸 ESP", out)
-        self.assertIn("🇮🇹 ITA", out)
+        self.assertIn("🇲🇦 MAR", out)
 
     def test_next_match_countdown_hours(self):
         ko = NOW + timedelta(hours=5, minutes=30)
