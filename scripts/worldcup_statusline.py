@@ -47,7 +47,7 @@ NO_DATA_TEXT = os.environ.get("WC_NO_DATA_TEXT", "⚽ World Cup 2026")
 # ----------------------------------------------------------------------------
 ABBR = {
     "Argentina": "ARG", "Australia": "AUS", "Austria": "AUT", "Belgium": "BEL",
-    "Brazil": "BRA", "Cameroon": "CMR", "Canada": "CAN", "Chile": "CHI",
+    "Brazil": "BRA", "Cameroon": "CMR", "Canada": "CAN",
     "Colombia": "COL", "Costa Rica": "CRC", "Croatia": "CRO", "Denmark": "DEN",
     "Ecuador": "ECU", "Egypt": "EGY", "England": "ENG", "France": "FRA",
     "Germany": "GER", "Ghana": "GHA", "Iran": "IRN", "Italy": "ITA",
@@ -65,7 +65,7 @@ ABBR = {
 
 FLAGS = {
     "ARG": "🇦🇷", "AUS": "🇦🇺", "AUT": "🇦🇹", "BEL": "🇧🇪",
-    "BRA": "🇧🇷", "CMR": "🇨🇲", "CAN": "🇨🇦", "CHI": "🇨🇱",
+    "BRA": "🇧🇷", "CMR": "🇨🇲", "CAN": "🇨🇦",
     "COL": "🇨🇴", "CRC": "🇨🇷", "CRO": "🇭🇷", "DEN": "🇩🇰",
     "ECU": "🇪🇨", "EGY": "🇪🇬", "ENG": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "FRA": "🇫🇷",
     "GER": "🇩🇪", "GHA": "🇬🇭", "IRN": "🇮🇷", "ITA": "🇮🇹",
