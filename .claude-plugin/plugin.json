@@ -1,0 +1,14 @@
+{
+  "name": "worldcup-2026-statusline",
+  "displayName": "World Cup 2026 Status Line",
+  "version": "1.0.0",
+  "description": "Shows live FIFA World Cup 2026 scores, last result, and next match in your Claude Code status bar.",
+  "author": {
+    "name": "mguzman",
+    "url": "https://github.com/mguzman/worldcup-claude-status-line"
+  },
+  "repository": "https://github.com/mguzman/worldcup-claude-status-line",
+  "license": "MIT",
+  "keywords": ["worldcup", "football", "soccer", "fifa", "statusline", "sports"],
+  "commands": ["./commands/"]
+}

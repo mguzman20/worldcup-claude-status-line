@@ -1,0 +1,7 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "python3 ~/.claude/worldcup-claude-status-line/scripts/worldcup_statusline.py",
+    "padding": 1
+  }
+}
